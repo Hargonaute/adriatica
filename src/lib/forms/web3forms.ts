@@ -6,7 +6,7 @@
 // The access key is public by design (it only identifies the form and its
 // recipient), so it ships in the client bundle. NEXT_PUBLIC_WEB3FORMS_KEY
 // overrides it, e.g. to point a preview at another recipient.
-const DEFAULT_ACCESS_KEY = '464c1d43-b84c-41e3-b05b-cf63b898168b';
+const DEFAULT_ACCESS_KEY = '05d0075b-e381-4b8e-92a5-2494007d30ee';
 
 export const WEB3FORMS_ENDPOINT = 'https://api.web3forms.com/submit';
 
