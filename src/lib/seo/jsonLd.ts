@@ -23,7 +23,7 @@ export const ORGANIZATION = {
   // Confirmed by the client (Nov 2026). Same URLs as the footer (common.json).
   sameAs: {
     linkedin: 'https://www.linkedin.com/company/k-adriatica-maghreb',
-    facebook: 'https://www.facebook.com/MAGHREBADRIATICA',
+    facebook: 'https://www.facebook.com/adriaticamaroc/',
     instagram: 'https://www.instagram.com/maghrebadriatica/',
   },
 } as const;
